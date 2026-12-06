@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Lakshmi Sravanthi!
 
-<!--
-**Lakshmisravanthi04/Lakshmisravanthi04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student interested in software development, web technologies, cloud computing, and data analytics.
+
+## 🎓 Education
+- B.Tech – Computer Science and Engineering (AIML)
+- SR University
+
+## 💻 Technical Skills
+- HTML, CSS, JavaScript
+- Python
+- Node.js, Express.js
+- MongoDB, SQL
+- Git and GitHub
+- Power BI
+- AWS Fundamentals
+
+## 🚀 Featured Projects
+- Digital Portfolio Builder
+- Intelligent Library Management System
+- Smart To-Do Cloud Project
+- Smart Parking Allocation System
+- Waste Management Analytics
+
+## 🌱 Currently Learning
+- Full-Stack Web Development
+- Cloud Computing
+- Data Analytics
+- Software Development
+
+## 📫 Connect With Me
+- GitHub: https://github.com/Lakshmisravanthi04
+
+Thanks for visiting my profile!
